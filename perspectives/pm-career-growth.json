@@ -1,0 +1,235 @@
+{
+  "topic": {
+    "slug": "pm-career-growth",
+    "name": "PM career growth",
+    "description": "How product managers grow: what to optimise for early on, and how hands-on to stay as you get more senior."
+  },
+  "debates": [
+    {
+      "slug": "early-career-outputs-or-impact",
+      "question": "Early in your PM career, should you focus on shipping outputs or on chasing impact?",
+      "left_label": "Nail the outputs first",
+      "left_summary": "Early on, people need you to get things done well. Ship, execute, be useful, and the impact (and the right to set strategy) follows.",
+      "right_label": "Impact is what gets you ahead",
+      "right_summary": "From day one, tie your work to business impact. That is what gets rewarded and promoted.",
+      "insight": "The output-first voices talk about the early-career stage specifically: execute well and build judgment, and you earn the right to more scope. The impact-first voices are mostly answering a different question, 'how do I get promoted?', usually for PMs who already have some scope. So the two ends agree more than they first appear: outputs early, impact as the measure as you grow.",
+      "positions": [
+        {
+          "episode": "vikrama-dhiman",
+          "position": -85,
+          "time": "00:07:11",
+          "stance": "Outputs come first; outcomes and direction only once you control which outputs matter.",
+          "quote": "While it is important to know at what stage of the career you are and what kind of a product that you are working on, the very first thing that anyone, when you're starting off, produces is outputs, okay? ... So focus on that output significantly."
+        },
+        {
+          "episode": "ian-mcallister",
+          "position": -45,
+          "time": "00:27:01",
+          "stance": "Junior PMs are asked to spec and ship; impact becomes how you're judged as you get more senior.",
+          "quote": "You have a project or a feature to ship or something like that and you're often not necessarily given a lot of latitude to build your own roadmap. But you're asked to ship this. So you want to spec it, you want to execute and do it. ... It's just that the expectations, it goes from being a nice to have as a junior or first time PM to as you get a little more senior, hopefully if things work the way they should work, that's really how you're evaluated."
+        },
+        {
+          "episode": "hilary-gridley",
+          "position": -35,
+          "time": "01:22:05",
+          "stance": "Her early work wasn't high-impact, but it built the judgment and taste she relies on now.",
+          "quote": "The work that I did in the beginning of my career, it didn't feel like it was all that important, in terms of the impact it was having, but it did feel like it was transformative, in terms of my own judgment and my own taste"
+        },
+        {
+          "episode": "bangaly-kaba",
+          "position": 40,
+          "time": "00:09:46",
+          "stance": "Impact is the measure, and it includes creating clarity, not just shipping. Then you prove it by delivering wins again and again.",
+          "quote": "And then actually delivering on that impact, showing that you can make progress quickly, that you can deliver fast lane wins as Casey Winters would say, or medium and slow wins and then actually showing that you can do this again and again is how you actually validate the impact"
+        },
+        {
+          "episode": "maggie-crowley",
+          "position": 55,
+          "time": "00:26:39",
+          "stance": "Her answer to 'how do I get promoted?' is always: create impact, even though it takes time.",
+          "quote": "And then of course people always want to get promoted, always ask that question and my answer is always create impact and that can take time."
+        },
+        {
+          "episode": "shweta-shriva",
+          "position": 60,
+          "time": "33:28",
+          "stance": "Don't optimise for the promotion; focus on impact and doing what's right for the business.",
+          "quote": "It is about you have to focus on the impact. It's about having an impact and then doing what is right for the business."
+        },
+        {
+          "episode": "sam-schillace",
+          "position": 70,
+          "time": "00:54:56",
+          "stance": "Careers are built on impact, which comes from doing what you're good at with intensity.",
+          "quote": "But I think there's, at the end of the day, the reason you get ahead in your career is you had a lot of impact."
+        }
+      ]
+    },
+    {
+      "slug": "senior-pms-hands-on-artifacts",
+      "question": "As you get more senior, should you keep producing the work (the docs and artifacts) yourself, or hand it over?",
+      "left_label": "Keep doing the work yourself",
+      "left_summary": "Senior leaders stay in the details and keep producing: write the PRDs, review everything, play-and-coach.",
+      "right_label": "Give it away",
+      "right_summary": "Your job becomes getting it done through others. Hand off what you're good at and move to the bigger problem.",
+      "insight": "The 'do it yourself' end is mostly founders and leaders who drive product directly (Chesky, Grant Lee) plus Vikrama, whose growth framework is built on artifacts as proof. The 'give it away' end comes from people who have lived through hypergrowth at Meta and Shopify, where the job outgrows you faster than you can do it. Nearly everyone in the middle says the same thing: stay in the details that matter, without micromanaging.",
+      "positions": [
+        {
+          "episode": "vikrama-dhiman",
+          "position": -85,
+          "time": "00:08:14",
+          "stance": "Even at the most senior levels, keep producing; don't lose your IC roots.",
+          "quote": "So that is very, very critical that as you are producing, even when you are at the senior most levels, don't forget your IC roots, don't forget the IC component. And sometimes it is necessary to just pull up your sleeves and go back and keep working on those things."
+        },
+        {
+          "episode": "grant-lee",
+          "position": -75,
+          "time": "01:40:33",
+          "stance": "Every people leader at Gamma is a player-coach who still does the work.",
+          "quote": "All of our people leaders are player coaches in that they still do the end work themselves and they can mentor and coach those around them."
+        },
+        {
+          "episode": "brian-chesky",
+          "position": -60,
+          "time": "00:32:17",
+          "stance": "Leaders are in the details. That isn't micromanagement; it's how you know the work is good.",
+          "quote": "I basically got involved in every single detail. And I basically told leaders that leaders are in the details. And there's this negative term called micromanagement, and I think there's a difference between micromanagement, which is telling people exactly what to do and being in the details."
+        },
+        {
+          "episode": "naomi-gleit",
+          "position": -45,
+          "time": "01:20:43",
+          "stance": "Running great process isn't enough; a PM has to bring their own first-hand perspective.",
+          "quote": "It's not enough for the PM to run this people in process that we talked about. Obviously I love that stuff. I lean that way, but at the end of the day, a PM cannot outsource their perspective or delegate their thinking through people and process."
+        },
+        {
+          "episode": "howie-liu",
+          "position": -30,
+          "time": "01:19:32",
+          "stance": "Care about the details that matter, but don't tip into micromanaging everything.",
+          "quote": "There is a world where you are so in the details and in every detail that you're basically just micromanaging and you're kind of creating like a euphemism for that."
+        },
+        {
+          "episode": "ami-vora",
+          "position": 25,
+          "time": "00:45:30",
+          "stance": "Her bias towards execution is something she still has to fight as a CPO.",
+          "quote": "And I still do, frankly, actually, there's moments where I retrench way too far into execution and worry a little less about long-term strategy. So it's definitely my bias still."
+        },
+        {
+          "episode": "luc-levesque",
+          "position": 40,
+          "time": "00:13:33",
+          "stance": "Past a point you're no longer doing the work; hiring well becomes the skill that matters.",
+          "quote": "Well, I think you reach a point in your career where you realize that hiring is the skill you now need to become world-class at because you're not no longer doing the work yourself. You're still of course involved and doing some of the work and getting your hands dirty, but the bulk of your team's success now will be the quality of the hires you make"
+        },
+        {
+          "episode": "boz",
+          "position": 65,
+          "time": "00:14:04",
+          "stance": "Your job isn't to do it yourself; it's to get it done, done well.",
+          "quote": "But what so often we forget is, more often than not, your job is not to do it yourself. Your job is to get it done, is to have the thing done, done well, done right, done competently."
+        },
+        {
+          "episode": "molly-graham",
+          "position": 85,
+          "time": "00:15:40",
+          "stance": "Give away your Legos: hand off the thing you're good at so you can take on the bigger job.",
+          "quote": "That means that if you actually just stay and build houses, eventually you're literally buried under a pile of Legos. Do you know what I mean? You held onto something that's down here and the opportunity is actually to stay on top of that pile and to learn to just give away your job every so often."
+        }
+      ]
+    }
+  ],
+  "guest_context": {
+    "vikrama-dhiman": [
+      "enterprise",
+      "b2c",
+      "operator",
+      "Gojek"
+    ],
+    "ian-mcallister": [
+      "enterprise",
+      "b2c",
+      "operator",
+      "Uber (ex-Amazon)"
+    ],
+    "hilary-gridley": [
+      "scaleup",
+      "b2c",
+      "operator",
+      "WHOOP"
+    ],
+    "bangaly-kaba": [
+      "enterprise",
+      "b2c",
+      "operator",
+      "YouTube (ex-Instagram, Instacart)"
+    ],
+    "maggie-crowley": [
+      "scaleup",
+      "b2b",
+      "operator",
+      "Toast"
+    ],
+    "shweta-shriva": [
+      "scaleup",
+      "b2c",
+      "operator",
+      "Waymo"
+    ],
+    "sam-schillace": [
+      "enterprise",
+      "both",
+      "operator",
+      "Microsoft"
+    ],
+    "grant-lee": [
+      "startup",
+      "both",
+      "founder",
+      "Gamma"
+    ],
+    "brian-chesky": [
+      "enterprise",
+      "b2c",
+      "founder",
+      "Airbnb"
+    ],
+    "naomi-gleit": [
+      "enterprise",
+      "b2c",
+      "operator",
+      "Meta"
+    ],
+    "howie-liu": [
+      "scaleup",
+      "b2b",
+      "founder",
+      "Airtable"
+    ],
+    "ami-vora": [
+      "scaleup",
+      "b2b",
+      "operator",
+      "Faire (ex-Meta)"
+    ],
+    "luc-levesque": [
+      "enterprise",
+      "b2b",
+      "operator",
+      "Shopify"
+    ],
+    "boz": [
+      "enterprise",
+      "b2c",
+      "operator",
+      "Meta"
+    ],
+    "molly-graham": [
+      "other",
+      "both",
+      "advisor",
+      "Glue Club (ex-Google, Facebook)"
+    ]
+  }
+}
